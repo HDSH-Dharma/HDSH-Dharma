@@ -7,7 +7,7 @@
 
 I'm Hafizd Dharma Saputra Hardiono, a third-year Informatics student at Universitas Ciputra Surabaya, Indonesia. I started with mobile apps. Now I'm most interested in one question: **how do you know when to trust what an AI tells you?**
 
-## Projects that ask it
+## Projects that questions it
 
 **[The Locked House](https://github.com/HDSH-Dharma/The-Locked-Room)** · Python, first-order logic, A*<br>
 An AI detective that may only accuse a suspect once the evidence proves it. Across 300 simulated cases played alone, it never accused the wrong person. I built the AI in a team of three.
