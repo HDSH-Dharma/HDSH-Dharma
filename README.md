@@ -19,7 +19,7 @@ Finds places to open a cafe near Surabaya's campuses, using sites we observed ou
 |---|---|---|
 | [FilamentIQ](https://github.com/HDSH-Dharma/CloudComputing) | Monitors 3D prints and tracks filament | Infrastructure, database, AI assistant backend |
 | [Jelajah KBS](https://github.com/HDSH-Dharma/Spatialab-Jelajah-KBS) | 3D map and AI guide for Surabaya Zoo | Database and zoo data |
-| [BudgetWatch](https://github.com/HDSH-Dharma/ALP-MAD) | Trip budgets on iPhone and Apple Watch | Budget feature, watch app, integration |
+| [LocaRuta](https://github.com/HDSH-Dharma/ALP-MAD) | Trip budgets on iPhone and Apple Watch | Budget feature, watch app, integration |
 
 ## Tools I use
 
