@@ -1,0 +1,23 @@
+name: Daily banner
+
+on:
+  schedule:
+    - cron: "7 17 * * *" # 00:07 in Surabaya
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 banner/banner.py
+      - name: Commit today's banner
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add banner/banner.svg
+          git diff --cached --quiet || git commit -m "Draw today's banner"
+          git push
