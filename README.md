@@ -1,0 +1,30 @@
+<img src="assets/header.svg" alt="Dharma. I build apps with AI, then test whether you should believe them." width="100%">
+
+I'm Hafizd Dharma Saputra Hardiono, a third-year Informatics student at Universitas Ciputra Surabaya, Indonesia. I started with mobile apps. Now I'm most interested in one question: **how do you know when to trust what an AI tells you?**
+
+## Projects that ask it
+
+**[The Locked House](https://github.com/HDSH-Dharma/The-Locked-Room)** · Python, first-order logic, A*<br>
+An AI detective that may only accuse a suspect once the evidence proves it. Across 300 simulated cases played alone, it never accused the wrong person. I led the team of three and built the AI.
+
+**[ECPresent](https://github.com/UCYenyen/ECPresentFrontend)** · Kotlin, TypeScript, Gemini<br>
+An Android app that gives feedback on your presentations. When the AI call failed, the first version gave the speaker a score of zero. I added retries and clear errors, then compared both versions over 48 runs.
+
+**[Buka Kafe](https://github.com/HDSH-Dharma/Comgraph-AFL-2)** · Python, GeoPandas, Canvas 2D<br>
+Finds places to open a cafe near Surabaya's campuses, using sites we observed ourselves. It shows how much data is missing instead of hiding it.
+
+## Things I've built with teams
+
+| Project | What it does | My part |
+|---|---|---|
+| [FilamentIQ](https://github.com/HDSH-Dharma/CloudComputing) | Monitors 3D prints and tracks filament | Infrastructure, database, AI assistant backend |
+| [Jelajah KBS](https://github.com/HDSH-Dharma/Spatialab-Jelajah-KBS) | 3D map and AI guide for Surabaya Zoo | Database and zoo data |
+| [BudgetWatch](https://github.com/HDSH-Dharma/ALP-MAD) | Trip budgets on iPhone and Apple Watch | Budget feature, watch app, integration |
+
+## Tools I use
+
+**Mobile:** Swift, SwiftUI, SwiftData, Kotlin, Jetpack Compose<br>
+**Backend and web:** TypeScript, Supabase, PostgreSQL, Laravel<br>
+**AI and data:** Python, Gemini API, GeoPandas
+
+I completed the Apple Developer Academy's Foundation Program, and I'm studying ethical hacking. I speak Indonesian, English and Mandarin.
