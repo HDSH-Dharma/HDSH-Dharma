@@ -1,7 +1,9 @@
-<img src="banner/banner.svg" alt="Hafizd Dharma, Informatics, Universitas Ciputra Surabaya. A palace wall with two lattice windows and a plaque reading 格物致知: study things closely to understand them." width="100%">
+<img src="banner/banner.svg" alt="Hafizd Dharma, Informatics, Universitas Ciputra Surabaya. A palace wall with a plaque reading 格物致知: study things closely to understand them. The left window shows eight bamboo slips, one of them poisoned, for my project Poisoned Sources. The right window shows Suro and Boyo, the shark and crocodile of Surabaya." width="100%">
 
-> 人的一生充满了选择，甭后悔。<br>
-> 此时此刻的您，便是命运带来的。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner/quote-dark.svg">
+  <img src="banner/quote-light.svg" alt="人的一生充满了选择，甭后悔。此时此刻的您，便是命运带来的。" width="100%">
+</picture>
 
 I'm Hafizd Dharma Saputra Hardiono, a third-year Informatics student at Universitas Ciputra Surabaya, Indonesia. I started with mobile apps. Now I'm most interested in one question: **how do you know when to trust what an AI tells you?**
 
