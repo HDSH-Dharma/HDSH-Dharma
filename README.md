@@ -1,6 +1,7 @@
 <img src="banner/banner.svg" alt="Hafizd Dharma, Informatics, Universitas Ciputra Surabaya. A palace wall with two lattice windows and a plaque reading 格物致知: study things closely to understand them." width="100%">
 
-<sub>The windows are drawn by [a small script](banner/banner.py), and their pattern changes every day.</sub>
+> 人的一生充满了选择，甭后悔。<br>
+> 此时此刻的您，便是命运带来的。
 
 I'm Hafizd Dharma Saputra Hardiono, a third-year Informatics student at Universitas Ciputra Surabaya, Indonesia. I started with mobile apps. Now I'm most interested in one question: **how do you know when to trust what an AI tells you?**
 
