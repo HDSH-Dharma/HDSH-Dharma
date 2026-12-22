@@ -5,7 +5,7 @@ I'm Hafizd Dharma Saputra Hardiono, a third-year Informatics student at Universi
 ## Projects that ask it
 
 **[The Locked House](https://github.com/HDSH-Dharma/The-Locked-Room)** · Python, first-order logic, A*<br>
-An AI detective that may only accuse a suspect once the evidence proves it. Across 300 simulated cases played alone, it never accused the wrong person. I led the team of three and built the AI.
+An AI detective that may only accuse a suspect once the evidence proves it. Across 300 simulated cases played alone, it never accused the wrong person. I built the AI in a team of three.
 
 **[ECPresent](https://github.com/UCYenyen/ECPresentFrontend)** · Kotlin, TypeScript, Gemini<br>
 An Android app that gives feedback on your presentations. When the AI call failed, the first version gave the speaker a score of zero. I added retries and clear errors, then compared both versions over 48 runs.
