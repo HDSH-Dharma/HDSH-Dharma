@@ -1,5 +1,3 @@
-<img src="assets/surabaya-map.svg" alt="Hafizd Dharma, Informatics student in Surabaya. A map of cafes around eight university campuses in Surabaya, from the Buka Kafe project." width="100%">
-
 I'm Hafizd Dharma Saputra Hardiono, a third-year Informatics student at Universitas Ciputra Surabaya, Indonesia. I started with mobile apps. Now I'm most interested in one question: **how do you know when to trust what an AI tells you?**
 
 ## Projects that ask it
