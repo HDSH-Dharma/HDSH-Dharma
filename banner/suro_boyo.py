@@ -111,6 +111,16 @@ def sea(y, direction, rng):
     return f'<g class="sea" fill="none" stroke="url(#gilt)" stroke-width="2.2" stroke-linecap="round">{waves}</g>'
 
 
+def place(animal, down, rng):
+    """Move an animal down to its row, a little off centre, facing left or right."""
+    x, y = rng.uniform(-10, 10), down + rng.uniform(-3, 3)
+    flip = f" translate({WINDOW_WIDTH} 0) scale(-1 1)" if rng.random() < .5 else ""
+    return f'<g transform="translate({x:.1f} {y:.1f}){flip}">{animal}</g>'
+
+
 def suro_and_boyo(day):
+    """Suro and Boyo trade places every day, so two days in a row never look the same."""
     rng = random.Random(day)
-    return f'<g transform="translate(9 9) scale(.94)">{sea(124, 1, rng)}{shark()}{crocodile()}{sea(226, -1, rng)}</g>'
+    shark_down, crocodile_down = (0, 0) if day % 2 else (108, -98)
+    return (f'<g transform="translate(9 9) scale(.94)">{sea(124, 1, rng)}{place(shark(), shark_down, rng)}'
+            f'{place(crocodile(), crocodile_down, rng)}{sea(226, -1, rng)}</g>')
