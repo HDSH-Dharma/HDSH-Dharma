@@ -16,8 +16,8 @@ jobs:
       - run: python3 banner/banner.py
       - name: Commit today's banner
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Hafizd Dharma Saputra Hardiono"
+          git config user.email "191931753+HDSH-Dharma@users.noreply.github.com"
           git add banner/banner.svg
           git diff --cached --quiet || git commit -m "Draw today's banner"
           git push
