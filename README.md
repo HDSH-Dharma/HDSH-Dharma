@@ -1,4 +1,4 @@
-<img src="banner/banner.svg" alt="Hafizd Dharma, Informatics, Universitas Ciputra Surabaya. A palace wall with a plaque reading 格物致知: study things closely to understand them. The left window shows eight bamboo slips, one of them poisoned, for my project Poisoned Sources. The right window shows Suro and Boyo, the shark and crocodile of Surabaya." width="100%">
+<img src="banner/banner.svg" alt="Hafizd Dharma, Informatics, Universitas Ciputra Surabaya. A palace wall with a plaque reading 格物致知: study things closely to understand them. The left window shows eight bamboo slips, one of them poisoned with a forged word marked in red, for my project Poisoned Sources. The right window shows Suro and Boyo, the shark and crocodile of Surabaya." width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner/quote-dark.svg">
