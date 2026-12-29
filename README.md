@@ -18,7 +18,7 @@ An Android app that gives feedback on your presentations. When the AI call faile
 **[Buka Kafe](https://github.com/HDSH-Dharma/Comgraph-AFL-2)** · Python, GeoPandas, Canvas 2D<br>
 Finds places to open a cafe near Surabaya's campuses, using sites we observed ourselves. It shows how much data is missing instead of hiding it.
 
-## Things I've built with teams
+## Other Things I've built with teams
 
 | Project | What it does | My part |
 |---|---|---|
