@@ -7,15 +7,14 @@ The forged word is marked in red. The snake moves to another slip every day.
 The text is from the Great Learning (Daxue), read from right to left. It ends
 with the words that the plaque comes from.
 """
-import math
 import random
 
-from drawing import DARK_GOLD, INK, WINDOW_WIDTH, line
+from drawing import DARK_GOLD, INK, WINDOW_WIDTH
 
 SLIPS, SLIP_WIDTH, GAP = 8, 30, 4
 MARGIN = (WINDOW_WIDTH - SLIPS * SLIP_WIDTH - (SLIPS - 1) * GAP) / 2
-ROWS = [36, 54, 84, 103, 122, 141, 186, 205]
-CORDS = [68, 168]
+ROWS = [33, 51, 84, 103, 122, 141, 186, 205]
+CORDS = [67, 168]
 # The snake skips the two outer slips, and never stays on a slip for two days.
 POISONED_ORDER = [4, 1, 6, 3, 5, 2]
 FIRST, AFTERWARDS = "先", "后"  # each slip the snake visits has the first word exactly once
@@ -38,23 +37,24 @@ def cord(y):
             'fill="none" stroke="#b3261d" stroke-width="2.6"/>')
 
 
-def snake(x):
-    body = [(x + 17 * math.sin(t * 4 * math.pi), 208 - t * 172) for t in (i / 110 for i in range(111))]
-    hx, hy = body[-1]
+def snake():
+    """It climbs along the edges of the slip and crosses only at the cords, so it hides no writing."""
+    x, y = -18, 36  # the head
+    body = f"M{x} 212q-3-7 0-14t0-14C-18 158 18 170 18 144q3-10 0-20t0-20t0-20C18 64-18 74-18 54q-3-9 0-18"
     strokes = [("#2a0303", 8.5, ""), ("#f0cb70", 5.5, ""), (DARK_GOLD, 1.6, ' stroke-dasharray="2 5"')]
     return "".join(
-        f'<path d="{line(body)}" fill="none" stroke="{colour}" stroke-width="{width}" stroke-linecap="round"{dash}/>'
+        f'<path d="{body}" fill="none" stroke="{colour}" stroke-width="{width}" stroke-linecap="round"{dash}/>'
         for colour, width, dash in strokes
     ) + (
-        f'<path d="M{hx - 5:.1f} {hy + 5:.1f}q-4-11 5-18q9 7 5 18z" fill="#f0cb70" stroke="#2a0303" stroke-width="1.4"/>'
-        f'<circle cx="{hx - 2.8:.1f}" cy="{hy - 4:.1f}" r="1.3" fill="#2a0303"/><circle cx="{hx + 2.8:.1f}" cy="{hy - 4:.1f}" r="1.3" fill="#2a0303"/>'
-        f'<path class="tongue" d="M{hx:.1f} {hy - 13:.1f}v-5l-3-4m3 4l3-4" fill="none" stroke="#e04a3a" stroke-width="1.5"/>'
+        f'<path d="M{x - 5} {y + 5}q-4-11 5-18q9 7 5 18z" fill="#f0cb70" stroke="#2a0303" stroke-width="1.4"/>'
+        f'<circle cx="{x - 2.8}" cy="{y - 4}" r="1.3" fill="#2a0303"/><circle cx="{x + 2.8}" cy="{y - 4}" r="1.3" fill="#2a0303"/>'
+        f'<path class="tongue" d="M{x} {y - 13}v-5l-3-4m3 4l3-4" fill="none" stroke="#e04a3a" stroke-width="1.5"/>'
     )
 
 
-def forged_word(x, y, glyph):
-    """The forged word on a red mark, on top of the snake so it is never hidden."""
-    return (f'<g transform="translate({x:.1f} {y:.1f})"><rect x="-11" y="-10" width="22" height="20" rx="3" '
+def forged_word(y, glyph):
+    """The forged word, on a red mark."""
+    return (f'<g transform="translate(0 {y})"><rect x="-11" y="-10" width="22" height="20" rx="3" '
             f'fill="#d3281c" stroke="#fff0bd" stroke-width="1.5"/><path d="{glyph}" fill="#fff0bd"/></g>')
 
 
@@ -67,9 +67,9 @@ def poisoned_sources(day, text, glyphs):
         words = text[column * len(ROWS):(column + 1) * len(ROWS)]
         shift = rng.uniform(-3, 3)
         if index == poisoned:
-            forged_y = ROWS[words.index(FIRST)] + shift
+            forged_y, slip_shift = ROWS[words.index(FIRST)], shift
             words = words.replace(FIRST, AFTERWARDS)
         slips.append(slip(index, words, glyphs, index == poisoned, shift))
     middle = MARGIN + poisoned * (SLIP_WIDTH + GAP) + SLIP_WIDTH / 2
-    return ("".join(slips) + "".join(cord(y) for y in CORDS) + snake(middle)
-            + forged_word(middle, forged_y, glyphs[AFTERWARDS]))
+    return ("".join(slips) + "".join(cord(y) for y in CORDS) + f'<g transform="translate({middle:.1f} {slip_shift:.1f})">'
+            + snake() + forged_word(forged_y, glyphs[AFTERWARDS]) + "</g>")
